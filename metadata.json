@@ -1,0 +1,6 @@
+{
+  "name": "Công nghiệp quốc phòng Việt Nam - Sức mạnh nội lực | Bài 1: STV và câu chuyện vượt qua huyền thoại",
+  "description": "E-Magazine Báo SGGP: STV và câu chuyện vượt qua huyền thoại - Loạt phóng sự Công nghiệp quốc phòng Việt Nam - Sức mạnh nội lực.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
